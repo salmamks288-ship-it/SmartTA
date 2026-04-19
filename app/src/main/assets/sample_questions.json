@@ -1,0 +1,54 @@
+{
+  "questions": [
+    {
+      "text": "What is the main purpose of Artificial Intelligence?",
+      "options": [
+        "To replace humans completely",
+        "To simulate human intelligence in machines",
+        "To create robots only",
+        "To store data"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "text": "Which of the following is an example of NLP?",
+      "options": [
+        "Image recognition",
+        "Speech-to-text conversion",
+        "Self-driving cars",
+        "Calculator"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "text": "What does API stand for?",
+      "options": [
+        "Application Programming Interface",
+        "Advanced Programming Integration",
+        "Application Protocol Interface",
+        "Automated Program Interface"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "text": "Which database is commonly used with Android?",
+      "options": [
+        "MySQL",
+        "MongoDB",
+        "SQLite",
+        "PostgreSQL"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "text": "What is Firebase?",
+      "options": [
+        "A database only",
+        "A mobile development platform by Google",
+        "A programming language",
+        "An operating system"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}
